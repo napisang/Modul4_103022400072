@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\Modul4_103022400072\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{224AE174-5189-424F-9A4F-CFDAC0630D2C}|Modul4_103022400072\\Modul4_103022400072.csproj|c:\\users\\user\\source\\repos\\modul4_103022400072\\modul4_103022400072\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{224AE174-5189-424F-9A4F-CFDAC0630D2C}|Modul4_103022400072\\Modul4_103022400072.csproj|solutionrelative:modul4_103022400072\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CEDF6D3B-8C1D-0D3F-2FBF-11779BCC7A04}|Modul4_103022400072\\Modul4_103022400072.csproj|c:\\users\\user\\source\\repos\\modul4_103022400072\\modul4_103022400072\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEDF6D3B-8C1D-0D3F-2FBF-11779BCC7A04}|Modul4_103022400072\\Modul4_103022400072.csproj|solutionrelative:modul4_103022400072\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEDF6D3B-8C1D-0D3F-2FBF-11779BCC7A04}|Modul4_103022400072\\Modul4_103022400072.csproj|c:\\users\\user\\source\\repos\\modul4_103022400072\\modul4_103022400072\\kodepaket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEDF6D3B-8C1D-0D3F-2FBF-11779BCC7A04}|Modul4_103022400072\\Modul4_103022400072.csproj|solutionrelative:modul4_103022400072\\kodepaket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +18,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KodePaket.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Modul4_103022400072\\Modul4_103022400072\\KodePaket.cs",
+              "RelativeDocumentMoniker": "Modul4_103022400072\\KodePaket.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Modul4_103022400072\\Modul4_103022400072\\KodePaket.cs*",
+              "RelativeToolTip": "Modul4_103022400072\\KodePaket.cs*",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T00:12:31.058Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,7 +41,7 @@
               "RelativeDocumentMoniker": "Modul4_103022400072\\Program.cs",
               "ToolTip": "C:\\Users\\USER\\source\\repos\\Modul4_103022400072\\Modul4_103022400072\\Program.cs",
               "RelativeToolTip": "Modul4_103022400072\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-16T23:52:22.627Z",
               "EditorCaption": ""
